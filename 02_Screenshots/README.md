@@ -15,13 +15,13 @@
 
 ## Experiment 2: Code Graph
 ### Code Graph Overview
-![Code Graph overview](./exp2_graph_overview.webp)
+![Code Graph overview](./exp2_graph_overview.png)
 
 ### Code Graph with Sidebar
-![Code Graph with sidebar](./exp2_graph_overview_sidebar.webp)
+![Code Graph with sidebar](./exp2_graph_overview_sidebar.png)
 
 ### `packages/dayjs` Details
-![packages/dayjs node details](./exp2_graph_dayjs_details.webp)
+![packages/dayjs node details](./exp2_graph_dayjs_details.png)
 
 ### `dayjs` Grep Verification (286 files)
 ![dayjs grep verification](./exp2_dayjs_grep_verification.png)
